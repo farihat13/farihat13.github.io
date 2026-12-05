@@ -772,3 +772,23 @@ a:focus {
     outline: 2px solid #0066cc;
     outline-offset: 2px;
 }
+/* Research page group headings */
+.group-heading {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #666;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 0.4rem;
+    margin: 2.5rem 0 1.5rem;
+}
+
+.research-nav h3+ul {
+    margin-bottom: 1rem;
+}
+
+.group-subheading {
+    font-size: 1rem;
+    color: #666;
+    margin: 2rem 0 1rem;
+}

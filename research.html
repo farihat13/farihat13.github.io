@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research Projects - Fariha Tabassum Islam</title>
+    <title>Research and Projects - Fariha Tabassum Islam</title>
     <meta name="description"
         content="Detailed research projects by Fariha Tabassum Islam">
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
@@ -19,31 +19,67 @@
             <div class="back-nav">
                 <a href="index.html">← Back to Home</a>
             </div>
-            <h1>Research Projects</h1>
+            <h1>Research and Projects</h1>
         </header>
 
         <!-- Main Content -->
         <main>
             <!-- Table of Contents -->
             <nav class="research-nav">
-                <h3>Projects</h3>
+                <h3>Research</h3>
                 <ul>
+                    <li><a href="#graph-storage">KV Formats for Graph Databases (KVLens)</a></li>
                     <li><a href="#project1">Safe Route Planning System</a></li>
-                    <li><a href="#project2">Crowdsourced Package Delivery</a></li>
-                    <!-- <li><a href="#project3">Multi-trajectory User Linking</a></li> -->
                     <li><a href="#project4">Representative Dissimilar Path Finding</a></li>
-                    <!-- <li><a href="#project5">Mobile Image Analysis in Healthcare</a></li> -->
-                    <li><a href="#project6">Reference Guided Genome Annotation</a></li>
-                    <li><a href="#project7">Credit Card Fraud Detection</a></li>
+                    <li><a href="#project2">Crowdsourced Package Delivery</a></li>
+                </ul>
+                <h3>Systems Projects</h3>
+                <ul>
+                    <li><a href="#tiered-memory">Tiered Memory Management for Linux</a></li>
+                    <li><a href="#kv-store">Distributed Key-Value Store in Rust</a></li>
+                    <li><a href="#page-cache">Linux Page Cache Bottleneck on Modern Storage</a></li>
+                    <li><a href="#external-sort">External Merge Sort for Multi-Tier Memory</a></li>
                 </ul>
             </nav>
+            <h2 class="group-heading">Research</h2>
+
+            <section id="graph-storage" class="project-section">
+                <div class="project-header">
+                    <h2>KV Formats for Graph Databases (KVLens)</h2>
+                    <div class="project-meta">
+                        <span class="status in-progress">Under Submission</span>
+                        <span>Ph.D. research, 2025 - present. In collaboration with the
+                            <a href="https://www.microsoft.com/en-us/research/group/gray-systems-lab/"
+                                target="_blank">Microsoft Gray Systems Lab</a>.</span>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <div class="project-description">
+                        <p>
+                            Many graph databases run on mature key-value (KV) stores to get durability, transactions and
+                            crash recovery for free. Each must choose a <em>KV format</em>: how vertices, edges,
+                            properties and indexes are organized into KV pairs. We study which KV format a graph
+                            database should use for a given workload.
+                        </p>
+                        <p>
+                            <em>Designing KV Formats for Graph Databases with KVLens</em>, under submission to PVLDB
+                            (VLDB 2027).
+                            <a href="https://github.com/farihat13/kvlens" target="_blank">Code</a>.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <h3 id="earlier" class="group-subheading">Earlier work: spatial data management</h3>
+
             <!-- Project 1 -->
             <section id="project1" class="project-section">
                 <div class="project-header">
                     <h2>Safe Route Planning System</h2>
                     <div class="project-meta">
                         <span class="status published">Published</span>
-                        <span><a href="data/Fariha Tabassum Islam MSc Thesis.pdf", target="_blank">Master’s thesis</a></span>
+                        <span><a href="data/Fariha Tabassum Islam MSc Thesis.pdf" target="_blank">Master’s thesis</a></span>
                         <span> Published in ICDE2021, extension accepted in TKDE2023 </span>
                     </div>
                 </div>
@@ -65,29 +101,6 @@
                             personalized safety scores with others. Our safe route planner can find
                             the safest routes for individuals and groups by considering both a fixed
                             and a set of flexible destination locations.
-                        </p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Project 2 -->
-            <section id="project2" class="project-section">
-                <div class="project-header">
-                    <h2>Crowdsourced Package Delivery using Public Transport Networks</h2>
-                    <div class="project-meta">
-                        <span class="status published">Completed</span>
-                        <span><a href="data/Fariha Tabassum Islam BSc Thesis.pdf", target="_blank">Undergrad Thesis</a></span>
-                    </div>
-                </div>
-
-                <div class="project-content">
-                    <div class="project-description">
-                        <p>
-                            The popularity of e-commerce has caused the rise of crowdsourced package delivery. In this
-                            research, we introduce an efficient approach to find the package delivery route based on the
-                            available journey plans of passengers in public transport networks. Our approach allows
-                            package transfers between the public transport passengers and thereby increase the success
-                            rate of the crowdsourced package delivery.
                         </p>
                     </div>
                 </div>
@@ -144,6 +157,29 @@
                 </div>
             </section>
 
+            <!-- Project 2 -->
+            <section id="project2" class="project-section">
+                <div class="project-header">
+                    <h2>Crowdsourced Package Delivery using Public Transport Networks</h2>
+                    <div class="project-meta">
+                        <span class="status published">Completed</span>
+                        <span><a href="data/Fariha Tabassum Islam BSc Thesis.pdf" target="_blank">Undergrad Thesis</a></span>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <div class="project-description">
+                        <p>
+                            The popularity of e-commerce has caused the rise of crowdsourced package delivery. In this
+                            research, we introduce an efficient approach to find the package delivery route based on the
+                            available journey plans of passengers in public transport networks. Our approach allows
+                            package transfers between the public transport passengers and thereby increase the success
+                            rate of the crowdsourced package delivery.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
             <!-- Project 5 -->
             <!-- <section id="project5" class="project-section">
                 <div class="project-header">
@@ -163,44 +199,80 @@
                 </div>
             </section> -->
 
-            <!-- Project 6 -->
-            <section id="project6" class="project-section">
+            <h2 class="group-heading">Systems Projects</h2>
+
+            <section id="tiered-memory" class="project-section">
                 <div class="project-header">
-                    <h2>Reference Guided Genome Annotation</h2>
+                    <h2>Tiered Memory Management for Linux</h2>
                     <div class="project-meta">
-                        <span class="status published">Completed</span>
-                        <span>Computational Biology master's course project</span>
+                        <span class="status completed">Completed</span>
+                        <span>Independent study with Andrea Arpaci-Dusseau, 2025</span>
                     </div>
                 </div>
 
                 <div class="project-content">
                     <div class="project-description">
                         <p>
-                            In this project, we annotate a target genome using a closely related, well-annotated
-                            reference genome using ensemble of RATT, Glimmer and BLAST.
+                            We reproduced the NOMAD experiments on a Linux tiered memory hierarchy that simulates CXL-based memory expanders. We studied NUMA balancing, page migration and asynchronous promotion in the kernel (the TPP and NOMAD patches), and verified page promotion and demotion behavior using NOMAD kernel statistics.
                         </p>
                     </div>
                 </div>
             </section>
 
-            <!-- Project 7 -->
-            <section id="project7" class="project-section">
+            <section id="kv-store" class="project-section">
                 <div class="project-header">
-                    <h2>Credit Card Fraud Detection</h2>
+                    <h2>Distributed Key-Value Store in Rust</h2>
                     <div class="project-meta">
-                        <span class="status published">Completed</span>
-                        <span>Network Security master's course project</span>
+                        <span class="status completed">Completed</span>
+                        <span>CS739 Distributed Systems, 2025</span>
                     </div>
                 </div>
 
                 <div class="project-content">
                     <div class="project-description">
                         <p>
-                            In this project, we detect credit card frauds using Siamese network.
+                            We built a distributed, partitioned key-value store from scratch in Rust. The system partitions the keyspace through a centralized manager, and uses log-based durability and Raft consensus for fault tolerance. We verified crash recovery and linearizability through fuzz and failure-injection tests on the YCSB benchmark.
                         </p>
                     </div>
                 </div>
             </section>
+
+            <section id="page-cache" class="project-section">
+                <div class="project-header">
+                    <h2>Linux Page Cache Bottleneck on Modern Storage</h2>
+                    <div class="project-meta">
+                        <span class="status completed">Completed</span>
+                        <span>CS736 Advanced Operating Systems, 2024</span>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <div class="project-description">
+                        <p>
+                            We studied why the Linux page cache limits throughput on fast storage. Using a memory-backed block device (null_blk) to remove device latency, we found that buffered writes reach 10 GB/s versus 69 GB/s with direct I/O. Profiling with perf and flame graphs showed that XArray spinlock contention (14.5% of CPU) and copies from user to kernel memory (14.7%) dominate the write path.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="external-sort" class="project-section">
+                <div class="project-header">
+                    <h2>External Merge Sort for Multi-Tier Memory</h2>
+                    <div class="project-meta">
+                        <span class="status completed">Completed</span>
+                        <span>CS764 Topics in Database Management Systems, 2024. <a href="https://github.com/farihat13/external-merge-sort" target="_blank">Code</a></span>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <div class="project-description">
+                        <p>
+                            We built an external merge sort engine in C++ for a multi-tier memory hierarchy (cache, DRAM, SSD and HDD). It uses a loser tree for efficient merging and removes duplicates in-stream. We verified ordering and integrity on datasets of up to 125 GB.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
         </main>
 
         <!-- Footer -->
